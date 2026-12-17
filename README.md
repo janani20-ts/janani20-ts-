@@ -1,2 +1,36 @@
-# janani20-ts-
-My Frontend Developer Portfolio
+
+# Hi 👋, I'm Janani T S
+
+### Aspiring Frontend Developer
+
+🎓 B.Sc. Information Technology Graduate (2025)
+
+💻 Interested in Frontend Development.
+
+🌱 Currently learning JavaScript and React.js.
+
+### About Me
+- Frontend Developer Intern at IppoPay Technologies.
+- Interested in creating responsive websites.
+- Academic Project: Visitor Management System.
+
+### Technical Skills
+- HTML
+- CSS
+- JavaScript
+- Python
+- PHP
+- C
+- C++
+
+### Education
+B.Sc. Information Technology
+Gobi Arts & Science College
+2022–2025
+
+### Career Goal
+Looking for an entry-level Remote Frontend Developer opportunity.
+
+### GitHub
+https://github.com/janani-ts
+

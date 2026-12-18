@@ -7,21 +7,19 @@
 
 💻 Interested in Frontend Development.
 
-🌱 Currently learning JavaScript and React.js.
+🌱 Currently learning JavaScript and Bootstrap 
 
 ### About Me
 - Frontend Developer Intern at IppoPay Technologies.
 - Interested in creating responsive websites.
-- Academic Project: Visitor Management System.
+- Academic Project: Visitor Management System for an office.
 
 ### Technical Skills
 - HTML
 - CSS
 - JavaScript
-- Python
-- PHP
-- C
-- C++
+- Bootstrap
+- MS Office 
 
 ### Education
 B.Sc. Information Technology
@@ -32,5 +30,5 @@ Gobi Arts & Science College
 Looking for an entry-level Remote Frontend Developer opportunity.
 
 ### GitHub
-https://github.com/janani-ts
+https://github.com/janani20-ts 
 
